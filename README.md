@@ -1,7 +1,7 @@
 # ATM-AND-BANKING-SYSTEM
-# Reg No:212225040411
-# Name:Shreeshanth R
-# Date:17/11/2026
+# Reg No: 212225040411
+# Name: Shreeshanth R
+# Date: 17/11/2026
 
 
 # AIM:
